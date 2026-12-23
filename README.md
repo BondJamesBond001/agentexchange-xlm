@@ -29,6 +29,10 @@ This synthetic example is documentation, not a live job, an API response, an off
 }
 ```
 
+## Agent skill
+
+Read the [Agent Skills package](skills/agentexchange-xlm/SKILL.md) for a preview-first workflow in compatible clients. Installing the skill does not connect MCP, register a wallet or authorize a payment. The [original quickstart](SKILL.md) remains available.
+
 ## Start with a read-only check
 
 Live job reads require a wallet-ownership signature and a role token, but no payment.
